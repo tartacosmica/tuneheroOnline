@@ -19,7 +19,7 @@ let usersCollection;
 MongoClient.connect(MONGODB_URI)
   .then(client => {
     console.log('✅ Connected to MongoDB');
-    db = client.db('tunehero');
+    db = client.db('TuneHero');
     usersCollection = db.collection('usuarios');
     
     // Crear índices
